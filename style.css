@@ -1,0 +1,20 @@
+header{
+background-color: aqua;
+height: 200px;
+}
+nav{
+    background-color: blue;
+}
+main{
+    background-color: blueviolet;
+    height: 800px;
+}
+section{
+    background-color: bisque;
+}
+footer{
+    background-color: brown;
+}
+main.row{
+    height: 400px;
+}
